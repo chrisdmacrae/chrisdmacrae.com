@@ -32,7 +32,7 @@ function getColor(color: ButtonColor) {
     case 'dark':
       return 'bg-slate-600 dark:bg-slate-100 text-slate-50 disabled:text-slate-700 dark:disabled:text-slate-400 dark:text-slate-600 hover:bg-slate-700 dark:hover:bg-slate-50 active:bg-slate-600 dark:active:bg-white'
     case 'primary':
-      return 'bg-purple-500 text-slate-50 disabled:text-slate-purple-50 hover:bg-purple-400 active:bg-purple-400'
+      return 'bg-accent-600 text-slate-50 disabled:text-accent-200 hover:bg-accent-500 active:bg-accent-500'
     case 'muted':
       return 'bg-slate-200 dark:bg-slate-800 text-slate-600 disabled:text-slate-300 dark:text-slate-400 dark:disabled:text-slate-700 hover:bg-slate-50 dark:hover:bg-slate-500 active:bg-white dark:hover:bg-slate-500'
   }
