@@ -83,9 +83,9 @@ const Frame: React.FC<{ live?: boolean, heading: string, children: React.ReactNo
       <div className="flex items-center gap-2">
         <span className="relative flex h-3 w-3">
           {live && (
-            <span className="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-pink-400 opacity-75" />
+            <span className="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-400 opacity-75" />
           )}
-          <span className={`relative inline-flex rounded-full h-3 w-3 ${live ? 'bg-pink-500' : 'bg-slate-400'}`} />
+          <span className={`relative inline-flex rounded-full h-3 w-3 ${live ? 'bg-accent-500' : 'bg-slate-400'}`} />
         </span>
         <Text as="span">
           <strong>{heading}</strong>
@@ -184,7 +184,7 @@ const Record: React.FC<{ image?: string, live: boolean }> = ({ image, live }) =>
         className={`absolute inset-0 rounded-full ${live ? 'motion-safe:animate-[spin_3s_linear_infinite]' : ''}`}
         style={{ background: GROOVES }}
       >
-        <span className="absolute inset-[30%] rounded-full overflow-hidden bg-pink-500">
+        <span className="absolute inset-[30%] rounded-full overflow-hidden bg-accent-500">
           {image && <img src={image} alt="" className="w-full h-full object-cover" />}
         </span>
         <span className="absolute inset-[47%] rounded-full bg-slate-100 dark:bg-slate-300" />
@@ -192,7 +192,7 @@ const Record: React.FC<{ image?: string, live: boolean }> = ({ image, live }) =>
       {/* Light catching the grooves stays put while the record turns */}
       <span className="absolute inset-0 rounded-full" style={{ background: SHEEN }} />
     </span>
-    <span className="absolute left-0 top-0 w-14 h-14 rounded-sm overflow-hidden bg-gradient-to-br from-purple-400 to-pink-600 shadow-md ring-1 ring-black/10">
+    <span className="absolute left-0 top-0 w-14 h-14 rounded-sm overflow-hidden bg-gradient-to-br from-accent-400 to-accent-700 shadow-md ring-1 ring-black/10">
       {image && <img src={image} alt="" className="w-full h-full object-cover" />}
     </span>
   </span>
@@ -207,7 +207,7 @@ const Television: React.FC<{ image?: string, live: boolean }> = ({ image, live }
     <span className="absolute top-0 left-1/2 w-px h-4 origin-bottom -rotate-[30deg] bg-slate-400 dark:bg-slate-500" />
     <span className="absolute top-0 left-1/2 w-px h-4 origin-bottom rotate-[30deg] bg-slate-400 dark:bg-slate-500" />
     <span className="relative flex gap-1 p-1 rounded-md bg-slate-700 dark:bg-slate-950 shadow-md ring-1 ring-black/10">
-      <span className="relative flex-1 aspect-[4/3] rounded-[30%/20%] overflow-hidden bg-gradient-to-br from-blue-500 to-indigo-600">
+      <span className="relative flex-1 aspect-[4/3] rounded-[30%/20%] overflow-hidden bg-gradient-to-br from-accent-500 to-accent-800">
         {image && (
           <img
             src={image}

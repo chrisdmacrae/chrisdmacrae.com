@@ -39,7 +39,7 @@ export const OgImage: React.FC<OgImageProps> = ({title, category, color = 'black
         fontSize: '64px',
         marginTop: 'auto', 
         color: 'transparent',
-        backgroundImage: 'linear-gradient(to right, rgb(250, 204, 21), rgb(217, 119, 6))',
+        backgroundImage: 'linear-gradient(to right, rgb(74, 222, 128), rgb(22, 163, 74))',
         backgroundClip: 'text'
       }} 
       >
@@ -72,7 +72,7 @@ function getColor(color: OgImageColor) {
     default:
       return {
         color: 'transparent',
-        backgroundImage: 'linear-gradient(to right, rgb(250, 204, 21), rgb(217, 119, 6))',
+        backgroundImage: 'linear-gradient(to right, rgb(74, 222, 128), rgb(22, 163, 74))',
         backgroundClip: 'text'
       }
   }

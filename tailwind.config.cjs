@@ -1,3 +1,4 @@
+const colors = require('tailwindcss/colors');
 const svgToDataUri = require("mini-svg-data-uri");
 const {
 default: flattenColorPalette,
@@ -9,7 +10,12 @@ module.exports = {
 	content: ['./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}'],
   darkMode: 'class',
 	theme: {
-		extend: {},
+		extend: {
+      colors: {
+        // Brand accent color. Change this one line to re-theme the site.
+        accent: colors.green,
+      },
+    },
 	},
 	plugins: [
 		function ({ addBase, addVariant, matchUtilities, theme }) {

@@ -37,27 +37,27 @@ function getColor(color: FaviconColor) {
     case 'primary':
       return {
         color: 'white',
-        backgroundImage: 'linear-gradient(to right, rgb(192, 132, 252), rgb(219, 39, 119))',
+        backgroundImage: 'linear-gradient(to right, rgb(34, 197, 94), rgb(22, 101, 52))',
       }
     case 'success':
       return {
         color: 'white',
-        backgroundImage: 'linear-gradient(to right, rgb(74, 222, 128), rgb(8, 145, 178))',
+        backgroundImage: 'linear-gradient(to right, rgb(74, 222, 128), rgb(21, 128, 61))',
       }
     case 'warning':
       return {
         color: 'white',
-        backgroundImage: 'linear-gradient(to right, rgb(250, 204, 21), rgb(217, 119, 6))',
+        backgroundImage: 'linear-gradient(to right, rgb(34, 197, 94), rgb(21, 128, 61))',
       }
     case 'info':
       return {
         color: 'white',
-        backgroundImage: 'linear-gradient(to right, rgb(59, 130, 246), rgb(79, 70, 229))',
+        backgroundImage: 'linear-gradient(to right, rgb(22, 163, 74), rgb(20, 83, 45))',
       }
     default:
       return {
         color: 'white',
-        backgroundImage: 'linear-gradient(to right, rgb(250, 204, 21), rgb(217, 119, 6))',
+        backgroundImage: 'linear-gradient(to right, rgb(34, 197, 94), rgb(21, 128, 61))',
       }
   }
 }
