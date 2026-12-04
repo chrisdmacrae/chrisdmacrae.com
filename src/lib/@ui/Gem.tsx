@@ -11,7 +11,7 @@ export type GemProps = {
 }
 
 export const Gem: React.FC<GemProps> = ({ label, icon, color = 'primary' }) => {
-  let classes = ['text-white w-32 h-32 rounded-lg border drop-shadow-md ring-1  flex flex-row items-center justify-center']
+  let classes = ['w-32 h-32 rounded-lg border drop-shadow-md ring-1  flex flex-row items-center justify-center']
 
   classes.push(getGradient(color))
 
@@ -32,13 +32,13 @@ export const Gem: React.FC<GemProps> = ({ label, icon, color = 'primary' }) => {
 function getGradient(color: GemColor) {
   switch(color) {
     case 'primary':
-      return 'ring-purple-300 dark:ring-transparent border-purple-200 dark:border-transparent bg-gradient-to-br from-purple-400 hover:from-purple-500 to-pink-600 hover:to-pink-700 transition-all'
+      return 'text-slate-900 ring-accent-300 dark:ring-transparent border-accent-200 dark:border-transparent bg-gradient-to-br from-accent-300 hover:from-accent-400 to-amber-400 hover:to-amber-500 transition-all'
     case 'success':
-      return 'ring-green-300 dark:ring-transparent border-green-200 dark:border-transparent bg-gradient-to-br from-green-400 to-cyan-600'
+      return 'text-white ring-lime-300 dark:ring-transparent border-lime-200 dark:border-transparent bg-gradient-to-br from-lime-600 to-green-700'
     case 'warning':
-      return 'ring-amber-300 dark:ring-transparent border-amber-200 dark:border-transparent bg-gradient-to-br bg-gradient-to-r from-yellow-400 to-amber-600'
+      return 'text-white ring-amber-300 dark:ring-transparent border-amber-200 dark:border-transparent bg-gradient-to-br from-amber-600 to-orange-700'
     case 'info':
-      return 'ring-blue-300 dark:ring-transparent border-blue-200 dark:border-transparent bg-gradient-to-br from-blue-500 to-indigo-600 dark:from-blue-300 dark:to-indigo-400'
+      return 'text-white ring-blue-300 dark:ring-transparent border-blue-200 dark:border-transparent bg-gradient-to-br from-blue-600 to-indigo-700'
   }
 }
 
