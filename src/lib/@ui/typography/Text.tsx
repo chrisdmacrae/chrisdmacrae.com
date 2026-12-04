@@ -47,7 +47,7 @@ function getGradient(gradient: TextGradient) {
         case 'success':
             return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-lime-600 to-accent-700 dark:from-lime-300 dark:to-accent-500'
         case 'warning':
-          return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-amber-600'
+          return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-orange-700 dark:from-yellow-400 dark:to-amber-500'
         case 'info':
             return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-cyan-700 dark:from-teal-300 dark:to-cyan-400'
     }
