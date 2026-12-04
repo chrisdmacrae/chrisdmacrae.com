@@ -21,13 +21,13 @@ export const Disclaimer: React.FC<DisclaimerProps> = ({ children, type = 'info' 
 function getType(type: DisclaimerType) {
   switch(type) {
     case 'primary':
-      return 'border-l-purple-500 dark:border-l-purple-500'
+      return 'border-l-accent-500 dark:border-l-accent-500'
     case 'success':
       return 'border-l-green-500 dark:border-l-green-500'
     case 'warning':
       return 'border-l-amber-500 dark:border-l-amber-500'
     case 'info':
-      return 'border-l-blue-500 dark:border-l-blue-500'
+      return 'border-l-fuchsia-500 dark:border-l-fuchsia-500'
   }
 }
 

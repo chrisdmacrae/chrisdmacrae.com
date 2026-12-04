@@ -21,8 +21,12 @@ const control = {
   'aria-invalid': error ? 'true' : undefined,
   'aria-describedby': error ? errorId : undefined,
   class: [
-    'w-full rounded-md px-3 py-2 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-50 shadow-sm outline-none ring-1 focus:ring-2 focus:ring-purple-500 transition-shadow',
-    error ? 'ring-red-500 dark:ring-red-400' : 'ring-slate-200 dark:ring-slate-700'
+    'w-full rounded-md px-3 py-2 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-50 shadow-sm outline-none transition-shadow',
+    // Errors stay red (not the rose accent) and also differ in shape: a thicker
+    // ring at rest and a red focus ring, plus an icon on the message below.
+    error
+      ? 'ring-2 ring-red-500 dark:ring-red-400 focus:ring-red-600 dark:focus:ring-red-300'
+      : 'ring-1 focus:ring-2 ring-slate-200 dark:ring-slate-700 focus:ring-accent-500'
   ].join(' ')
 }
 ---
@@ -32,6 +36,9 @@ const control = {
     ? <textarea {...control} rows={8}>{value}</textarea>
     : <input {...control} type={type} value={value} />}
   {error && (
-    <p id={errorId} class="text-sm text-red-700 dark:text-red-400">{error}</p>
+    <p id={errorId} class="flex items-center gap-1.5 text-sm font-semibold text-red-700 dark:text-red-400">
+      <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4 shrink-0"><path fill-rule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495zM10 6a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0v-3.5A.75.75 0 0110 6zm0 9a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" /></svg>
+      {error}
+    </p>
   )}
 </div>
