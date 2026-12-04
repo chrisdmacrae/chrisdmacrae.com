@@ -32,13 +32,13 @@ export const Gem: React.FC<GemProps> = ({ label, icon, color = 'primary' }) => {
 function getGradient(color: GemColor) {
   switch(color) {
     case 'primary':
-      return 'ring-purple-300 dark:ring-transparent border-purple-200 dark:border-transparent bg-gradient-to-br from-purple-400 hover:from-purple-500 to-pink-600 hover:to-pink-700 transition-all'
+      return 'ring-accent-300 dark:ring-transparent border-accent-200 dark:border-transparent bg-gradient-to-br from-accent-500 hover:from-accent-600 to-emerald-700 hover:to-emerald-800 transition-all'
     case 'success':
-      return 'ring-green-300 dark:ring-transparent border-green-200 dark:border-transparent bg-gradient-to-br from-green-400 to-cyan-600'
+      return 'ring-lime-300 dark:ring-transparent border-lime-200 dark:border-transparent bg-gradient-to-br from-lime-500 to-accent-700'
     case 'warning':
       return 'ring-amber-300 dark:ring-transparent border-amber-200 dark:border-transparent bg-gradient-to-br bg-gradient-to-r from-yellow-400 to-amber-600'
     case 'info':
-      return 'ring-blue-300 dark:ring-transparent border-blue-200 dark:border-transparent bg-gradient-to-br from-blue-500 to-indigo-600 dark:from-blue-300 dark:to-indigo-400'
+      return 'ring-teal-300 dark:ring-transparent border-teal-200 dark:border-transparent bg-gradient-to-br from-teal-500 to-cyan-700'
   }
 }
 

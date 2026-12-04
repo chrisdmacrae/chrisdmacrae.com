@@ -22,7 +22,7 @@ export const OgImage: React.FC<OgImageProps> = ({title, category, color = 'black
       {category && (
         <h2 style={{
           fontSize: '48px',
-          color: 'rgb(15, 23, 42)'  
+          color: 'rgb(3, 30, 17)'  
         }}>
           {category}
         </h2>
@@ -39,7 +39,7 @@ export const OgImage: React.FC<OgImageProps> = ({title, category, color = 'black
         fontSize: '64px',
         marginTop: 'auto', 
         color: 'transparent',
-        backgroundImage: 'linear-gradient(to right, rgb(250, 204, 21), rgb(217, 119, 6))',
+        backgroundImage: 'linear-gradient(to right, rgb(34, 197, 94), rgb(4, 120, 87))',
         backgroundClip: 'text'
       }} 
       >
@@ -54,19 +54,19 @@ function getColor(color: OgImageColor) {
     case 'primary':
       return {
         color: 'transparent',
-        backgroundImage: 'linear-gradient(to right, rgb(192, 132, 252), rgb(219, 39, 119))',
+        backgroundImage: 'linear-gradient(to right, rgb(34, 197, 94), rgb(4, 120, 87))',
         backgroundClip: 'text'
       }
     case 'success':
       return {
         color: 'transparent',
-        backgroundImage: 'linear-gradient(to right, rgb(74, 222, 128), rgb(8, 145, 178))',
+        backgroundImage: 'linear-gradient(to right, rgb(101, 163, 13), rgb(21, 128, 61))',
         backgroundClip: 'text'
       }
     case 'info':
       return {
         color: 'transparent',
-        backgroundImage: 'linear-gradient(to right, rgb(59, 130, 246), rgb(79, 70, 229))',
+        backgroundImage: 'linear-gradient(to right, rgb(13, 148, 136), rgb(14, 116, 144))',
         backgroundClip: 'text'
       }
     default:

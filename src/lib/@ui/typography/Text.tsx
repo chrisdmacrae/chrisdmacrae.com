@@ -43,13 +43,13 @@ function getSize(size: TextSize) {
 function getGradient(gradient: TextGradient) {
     switch (gradient) {
         case 'primary':
-            return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600'
+            return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-accent-600 to-emerald-700 dark:from-accent-400 dark:to-emerald-500'
         case 'success':
-            return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-cyan-600'
+            return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-lime-600 to-accent-700 dark:from-lime-300 dark:to-accent-500'
         case 'warning':
           return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-amber-600'
         case 'info':
-            return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-600 dark:from-blue-300 dark:to-indigo-400'
+            return 'text-transparent dark:text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-cyan-700 dark:from-teal-300 dark:to-cyan-400'
     }
 }
 

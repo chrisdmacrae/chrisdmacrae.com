@@ -4,7 +4,7 @@ export type FaviconProps = {
   color: FaviconColor
 }
 
-export const Favicon: React.FC<FaviconProps> = ({color = 'warning'}) => {
+export const Favicon: React.FC<FaviconProps> = ({color = 'primary'}) => {
   const wrapperStyles = getColor(color)
 
 
@@ -37,12 +37,12 @@ function getColor(color: FaviconColor) {
     case 'primary':
       return {
         color: 'white',
-        backgroundImage: 'linear-gradient(to right, rgb(192, 132, 252), rgb(219, 39, 119))',
+        backgroundImage: 'linear-gradient(to right, rgb(22, 163, 74), rgb(4, 120, 87))',
       }
     case 'success':
       return {
         color: 'white',
-        backgroundImage: 'linear-gradient(to right, rgb(74, 222, 128), rgb(8, 145, 178))',
+        backgroundImage: 'linear-gradient(to right, rgb(101, 163, 13), rgb(21, 128, 61))',
       }
     case 'warning':
       return {
@@ -52,7 +52,7 @@ function getColor(color: FaviconColor) {
     case 'info':
       return {
         color: 'white',
-        backgroundImage: 'linear-gradient(to right, rgb(59, 130, 246), rgb(79, 70, 229))',
+        backgroundImage: 'linear-gradient(to right, rgb(13, 148, 136), rgb(14, 116, 144))',
       }
     default:
       return {

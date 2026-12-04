@@ -1,3 +1,4 @@
+const colors = require('tailwindcss/colors');
 const svgToDataUri = require("mini-svg-data-uri");
 const {
 default: flattenColorPalette,
@@ -9,7 +10,27 @@ module.exports = {
 	content: ['./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue}'],
   darkMode: 'class',
 	theme: {
-		extend: {},
+		extend: {
+      colors: {
+        // Brand accent color: links, focus rings, buttons and the brand gradient.
+        accent: colors.green,
+        // A green-tinted neutral in place of the default blue-gray slate. Same
+        // lightness steps as Tailwind's slate, with the hue turned to green.
+        slate: {
+          50: '#f7fbf9',
+          100: '#eff7f2',
+          200: '#ddece3',
+          300: '#c3dbcc',
+          400: '#8ba897',
+          500: '#5b7b69',
+          600: '#3f5c4c',
+          700: '#2b4838',
+          800: '#152f22',
+          900: '#031e11',
+          950: '#000c03',
+        },
+      },
+    },
 	},
 	plugins: [
 		function ({ addBase, addVariant, matchUtilities, theme }) {

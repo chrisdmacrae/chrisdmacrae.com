@@ -17,7 +17,7 @@ export const components = {
   hr: (props: any) => <hr className="my-10 lg:my-20 border-0 border-b border-slate-200 dark:border-slate-700" {...props} />,
   img: (props: any) => <img {...props} className="w-full h-auto rounded-lg overflow-hidden" />,
   p: (props: any) => <Text as='p' {...props} />,
-  a: (props: any) => <a className="text-blue-500" {...props} />,
+  a: (props: any) => <a className="text-accent-700 dark:text-accent-400" {...props} />,
   ul: (props: any) => <ul className="list-disc list-outside marker:text-slate-500 dark:marker:text-slate-600 text-slate-900 dark:text-slate-50 pl-6 pt-2 mb-4" {...props} />,
   ol: (props: any) => <ol className="list-decimal list-outside text-slate-900 dark:text-slate-50 pl-6 pt-2 mb-4" {...props} />,
   li: ({children, ...props}: any) => <li {...props}><Text>{children}</Text></li>,
